@@ -254,3 +254,11 @@ export interface TopicHighlightsSectionProps {
   topics: TopicHighlightItem[];
   className?: string;
 }
+
+export interface MagneticButtonProps {
+  href?: string;
+  onClick?: () => void;
+  className?: string;
+  ariaLabel?: string;
+  children: React.ReactNode;
+}

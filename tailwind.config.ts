@@ -27,6 +27,27 @@ export default {
         "ai-muted": "var(--ai-muted)",
         "ai-line": "var(--ai-line)",
         "ai-panel": "var(--ai-panel)",
+        /* AIO landing page (dark) */
+        aio: {
+          bg: "var(--aio-bg)",
+          panel: "var(--aio-panel)",
+          raised: "var(--aio-raised)",
+          line: "var(--aio-line)",
+          "line-strong": "var(--aio-line-strong)",
+          ink: "var(--aio-ink)",
+          text: "var(--aio-text)",
+          muted: "var(--aio-muted)",
+          accent: "var(--aio-accent)",
+          success: "var(--aio-success)",
+          warn: "var(--aio-warn)",
+          paper: "var(--aio-paper)",
+          "paper-ink": "var(--aio-paper-ink)",
+          chatgpt: "var(--aio-chatgpt)",
+          google: "var(--aio-google)",
+          perplexity: "var(--aio-perplexity)",
+          gemini: "var(--aio-gemini)",
+          claude: "var(--aio-claude)",
+        },
         background: "var(--background)",
         "secondary-background": "var(--secondary-background)",
         foreground: "var(--foreground)",
@@ -172,6 +193,44 @@ export default {
           from: { transform: "scaleY(0)" },
           to: { transform: "scaleY(1)" },
         },
+        /* AIO landing page keyframes */
+        "aio-caret": {
+          "50%": { opacity: "0" },
+        },
+        "aio-demo-enter": {
+          from: {
+            opacity: "0",
+            transform: "perspective(1800px) translateY(80px) rotateX(14deg) scale(0.96)",
+          },
+          to: {
+            opacity: "1",
+            transform: "perspective(1800px) translateY(0) rotateX(0) scale(1)",
+          },
+        },
+        "aio-edge-shine": {
+          "0%": { transform: "translateX(-120%)" },
+          "100%": { transform: "translateX(220%)" },
+        },
+        "aio-shimmer": {
+          "0%": { backgroundPosition: "200% 0" },
+          "100%": { backgroundPosition: "-200% 0" },
+        },
+        "aio-beam-x": {
+          "0%": { transform: "translateX(-100%)" },
+          "100%": { transform: "translateX(400%)" },
+        },
+        "aio-pulse-dot": {
+          "0%, 100%": { opacity: "0.35", transform: "scale(0.85)" },
+          "50%": { opacity: "1", transform: "scale(1)" },
+        },
+        "aio-grid-walk": {
+          "0%": { backgroundPosition: "0 0" },
+          "100%": { backgroundPosition: "48px 48px" },
+        },
+        "aio-progress": {
+          from: { transform: "scaleX(0)" },
+          to: { transform: "scaleX(1)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -189,6 +248,14 @@ export default {
         "ai-scroll": "ai-scroll 28s linear infinite",
         "ai-typing": "ai-typing 1s infinite",
         "ai-wave": "ai-wave 0.85s infinite ease-in-out",
+        "aio-caret": "aio-caret 1s steps(1) infinite",
+        "aio-demo-enter": "aio-demo-enter 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both",
+        "aio-edge-shine": "aio-edge-shine 2.6s ease-in-out 1.2s 1 both",
+        "aio-shimmer": "aio-shimmer 2.2s linear infinite",
+        "aio-beam-x": "aio-beam-x 3.2s ease-in-out infinite",
+        "aio-pulse-dot": "aio-pulse-dot 1.1s ease-in-out infinite",
+        "aio-grid-walk": "aio-grid-walk 6s linear infinite",
+        "aio-progress": "aio-progress linear both",
       },
     },
   },

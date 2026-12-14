@@ -20,6 +20,7 @@ export default function RootHeaderFooterGuard({
     "/services/digital-marketing/google-ads",
     "/landing-pages/website-design/us",
     "/landing-pages/ai-calling",
+    "/aio",
     "/testing",
     // Add other landing roots here if they have their own layout
   ];

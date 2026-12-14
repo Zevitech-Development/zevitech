@@ -60,6 +60,7 @@ const staticRoutes: string[] = [
   "/landing-pages/shopify-development",
   "/landing-pages/website-design",
   "/landing-pages/ai-calling",
+  "/aio",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
