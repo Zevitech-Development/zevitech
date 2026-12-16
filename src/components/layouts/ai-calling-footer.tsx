@@ -37,7 +37,7 @@ export default function AiCallingFooter() {
         </div>
         <p className="text-center text-[var(--ai-muted)] text-xs mt-[30px] opacity-80">
           © 2026 Zevitech · AI Sales Agents. Serving the US, UK, Australia &amp;
-          Gulf. Built since 2009.
+          Gulf.
         </p>
       </div>
     </footer>
