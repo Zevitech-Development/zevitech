@@ -68,6 +68,48 @@
   --ai-grad-g: linear-gradient(135deg, #10b981, #2ba8ff);
 }
 
+/* ── Shopify landing page tokens (light, Zevitech blue) ── */
+.shop-lp {
+  --shop-ink: #0e1116;
+  --shop-text: #3a404b;
+  --shop-muted: #5b6270;
+  --shop-line: #e1e4ea;
+  --shop-line-soft: #eceef2;
+  --shop-soft: #f5f6f8;
+  --shop-tint: #eef4ff;
+  --shop-tint-line: #d6e2fa;
+  --shop-accent: #1463f3;
+  --shop-accent-hover: #0b4bc4;
+  --shop-accent-soft: #f2f6ff;
+  --shop-navy: #0b1b3f;
+  --shop-navy-card: #13284f;
+  --shop-navy-line: #24407a;
+  --shop-navy-text: #c9d3e8;
+  --shop-navy-muted: #b8c4de;
+  --shop-navy-label: #9fb3da;
+  --shop-navy-accent: #8db8ff;
+  /* Orbit hero */
+  --shop-paper: #fbfaf7;
+  --shop-quiet: #8b8a87;
+  --shop-hairline: #d9d7d2;
+  --shop-glass-from: #efefed;
+  --shop-glass-via: #f8f8f7;
+  --shop-glass-to: #e3e3e1;
+  --shop-panel-back: #ebebe9;
+  --shop-ic-green-from: #e2fc94;
+  --shop-ic-green-to: #acdf40;
+  --shop-ic-violet-from: #d2c3ff;
+  --shop-ic-violet-to: #9c84f4;
+  --shop-ic-orange-from: #ffc996;
+  --shop-ic-orange-to: #ff964a;
+  --shop-ic-blue-from: #b9d4ff;
+  --shop-ic-blue-to: #5e8ff0;
+  --shop-ic-pink-from: #ffc0d2;
+  --shop-ic-pink-to: #ef6f98;
+  --shop-ic-teal-from: #a8f0de;
+  --shop-ic-teal-to: #38c4a2;
+}
+
 /* ── AIO landing page tokens (dark) ── */
 .aio-lp {
   --aio-bg: #07080a;
