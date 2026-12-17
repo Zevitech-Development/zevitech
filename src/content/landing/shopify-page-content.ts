@@ -63,7 +63,7 @@ export const shopifyLpMeta = {
   title: "Shopify Development Agency | Custom Store Design & Setup | Zevitech",
   description:
     "Shopify development agency for custom store design, store setup and migration to Shopify. Fixed-price quotes, clear packages from $599. Get your store plan in 60 seconds.",
-  path: "/landing-pages/shopify-development",
+  path: "/shopify",
 };
 
 export const shopifyLpHeaderContent: ShopifyLpHeaderProps = {

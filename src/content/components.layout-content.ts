@@ -35,7 +35,7 @@ export const serviceLinks = [
     name: "Social Media Kit Design",
     href: "/services/branding-design/social-media-kit-design",
   },
-  { name: "E-Commerce Website", href: "/landing-pages/shopify-development" },
+  { name: "E-Commerce Website", href: "/shopify" },
 ];
 
 export const socialLinks = [
@@ -110,7 +110,7 @@ export const servicesConfig = {
         },
         {
           label: "Shopify Website Development",
-          href: "/landing-pages/shopify-development",
+          href: "/shopify",
         },
         {
           label: "WooCommerce Website Development",

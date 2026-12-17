@@ -15,7 +15,7 @@ export default function RootHeaderFooterGuard({
   // Hide global header/footer only on specific landing roots
   const landingRoots = [
     "/landing-pages/logo-design",
-    "/landing-pages/shopify-development",
+    "/shopify",
     "/landing-pages/website-design",
     "/services/digital-marketing/google-ads",
     "/landing-pages/website-design/us",

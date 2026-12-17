@@ -57,7 +57,7 @@ const staticRoutes: string[] = [
   "/landing-pages/logo-design/mascot-design",
   "/landing-pages/logo-design/minimal-design",
   "/landing-pages/logo-design/wordmark-design",
-  "/landing-pages/shopify-development",
+  "/shopify",
   "/landing-pages/website-design",
   "/landing-pages/ai-calling",
   "/aio",
